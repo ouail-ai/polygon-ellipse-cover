@@ -10,7 +10,7 @@ The idea is a divide-and-conquer / greedy strategy:
 
 ![decomposition and ellipse cover](assets/image_demo.png)
 
-*Left: a cross-shaped polygon split into 4 convex pieces. Right: each piece covered by its minimum-volume enclosing ellipse.*
+*Left: a non-convex polygon. Middle: Splitting the polygon into 9 convex pieces. Right: each piece covered by its minimum-volume enclosing ellipse.*
 
 ## Install
 
